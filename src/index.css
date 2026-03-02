@@ -1,0 +1,57 @@
+/* =============================================
+   index.css — Global Styles
+   Applies base styles to the whole application
+   ============================================= */
+
+/* CSS Variables — easy theming from one place */
+:root {
+  --bg: #0d0f14;
+  --surface: #161b25;
+  --surface2: #1e2535;
+  --accent: #4f8ef7;
+  --accent2: #a78bfa;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --text: #e2e8f0;
+  --text-muted: #64748b;
+  --border: rgba(255,255,255,0.07);
+  --radius: 14px;
+  --font: 'Space Grotesk', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+
+/* Reset default browser styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base body styles */
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Smooth scrolling across the page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default list styling */
+ul { list-style: none; }
+
+/* Base link styling */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Custom scrollbar for a polished look */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--surface2); border-radius: 99px; }

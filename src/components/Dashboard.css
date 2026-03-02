@@ -1,0 +1,105 @@
+/* =============================================
+   Dashboard.css — Styles for the Dashboard
+   ============================================= */
+
+.dashboard {
+  animation: fadeIn 0.4s ease; /* Fade in when tab changes */
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Header row: title on left, search on right */
+.dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.5px;
+}
+
+.section-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Search Input */
+.search-input {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 0.9rem;
+  min-width: 240px;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79, 142, 247, 0.1);
+}
+
+/* Result count text */
+.result-count {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Base grid layout */
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+/* Users — 3-column grid on wide screens */
+.grid-users {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+/* Posts — 2-column grid */
+.grid-posts {
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+
+/* Todos — single column list */
+.grid-todos {
+  grid-template-columns: 1fr;
+  max-width: 720px;
+}
+
+/* Error box */
+.error-box {
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: center;
+  color: var(--danger);
+}
+
+.error-box span { font-size: 2rem; }
+.error-box p { margin-top: 8px; }
+
+/* Empty state */
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px;
+  color: var(--text-muted);
+}
